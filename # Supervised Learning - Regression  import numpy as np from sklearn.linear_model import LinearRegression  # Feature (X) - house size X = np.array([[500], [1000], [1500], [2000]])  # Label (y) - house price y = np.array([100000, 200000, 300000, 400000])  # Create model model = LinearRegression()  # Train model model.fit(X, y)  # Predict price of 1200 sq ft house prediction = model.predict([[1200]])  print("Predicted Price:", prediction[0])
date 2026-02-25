@@ -1,0 +1,21 @@
+# Supervised Learning - Regression
+
+import numpy as np
+from sklearn.linear_model import LinearRegression
+
+# Feature (X) - house size
+X = np.array([[500], [1000], [1500], [2000]])
+
+# Label (y) - house price
+y = np.array([100000, 200000, 300000, 400000])
+
+# Create model
+model = LinearRegression()
+
+# Train model
+model.fit(X, y)
+
+# Predict price of 1200 sq ft house
+prediction = model.predict([[1200]])
+
+print("Predicted Price:", prediction[0])
